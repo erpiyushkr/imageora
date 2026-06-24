@@ -1,0 +1,61 @@
+{
+    "name": "imageora",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Everything Your Images Need.",
+    "main": "src/app/page.tsx",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "export": "next build",
+        "lint": "eslint . --ext .ts,.tsx --max-warnings 0",
+        "typecheck": "tsc --noEmit",
+        "format": "prettier --write .",
+        "test": "vitest",
+        "check": "npm run typecheck && npm run lint"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/erpiyushkr/imageora.git"
+    },
+    "keywords": [
+        "image",
+        "image processing",
+        "ai",
+        "frontend"
+    ],
+    "author": "",
+    "license": "MIT",
+    "overrides": {
+        "postcss": "^8.5.10"
+    },
+    "dependencies": {
+        "next": "^15.0.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "zustand": "^4.4.0",
+        "react-hook-form": "^7.0.0",
+        "lucide-react": "^0.278.0",
+        "clsx": "^1.2.1",
+        "tailwind-merge": "^1.14.0",
+        "class-variance-authority": "^0.7.1"
+    },
+    "devDependencies": {
+        "typescript": "^5.4.2",
+        "tailwindcss": "^4.0.0",
+        "postcss": "^8.5.10",
+        "autoprefixer": "^10.4.0",
+        "vitest": "^0.34.0",
+        "eslint": "^8.50.0",
+        "eslint-config-next": "^15.0.0",
+        "prettier": "^3.0.0",
+        "husky": "^8.0.0",
+        "lint-staged": "^13.0.0",
+        "ts-node": "^10.9.1",
+        "@types/react": "^18.2.21",
+        "@types/node": "^20.4.0",
+        "@typescript-eslint/parser": "^6.0.0",
+        "@typescript-eslint/eslint-plugin": "^6.0.0"
+    }
+}

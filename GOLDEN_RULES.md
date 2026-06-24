@@ -7,3 +7,6 @@
 5. No backend unless explicitly approved by a decision file.
 6. GitHub Pages compatibility mandatory for docs and marketing.
 7. TypeScript only. Heavy tasks must use workers.
+8. No secret API keys in browser code.
+9. AI can suggest requirements, but deterministic validators decide what is applied.
+10. Government-form presets must record source and verification status.

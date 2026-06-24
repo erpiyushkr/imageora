@@ -1,0 +1,18 @@
+{
+  "id": "generic-photo-under-50kb",
+  "name": "Generic Photo Under 50 KB",
+  "category": "government",
+  "status": "example-only",
+  "source_url": null,
+  "verified_on": null,
+  "notes": "Example-only preset for development. Do not present as an official government or exam requirement.",
+  "requirements": {
+    "outputFormat": "jpg",
+    "width": 200,
+    "height": 230,
+    "minBytes": 20480,
+    "maxBytes": 51200,
+    "keepAspectRatio": false,
+    "backgroundColor": "#ffffff"
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "src/**/*.{ts,tsx}": [
+        "eslint --fix",
+        "prettier --write"
+    ],
+    "*.{js,ts,json,md}": [
+        "prettier --write"
+    ]
+}

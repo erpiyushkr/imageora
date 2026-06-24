@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://imageora.local/presets/schema/optimizer-preset.schema.json",
+  "title": "Imageora Optimizer Preset",
+  "type": "object",
+  "required": ["id", "name", "category", "status", "requirements"],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["government", "exam", "document", "social", "custom"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["verified", "draft", "example-only", "deprecated"]
+    },
+    "source_url": {
+      "type": ["string", "null"],
+      "format": "uri"
+    },
+    "verified_on": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "requirements": {
+      "type": "object",
+      "properties": {
+        "outputFormat": {
+          "type": "string",
+          "enum": ["jpg", "png", "webp", "avif"]
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "minBytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxBytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "dpi": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "keepAspectRatio": {
+          "type": "boolean"
+        },
+        "backgroundColor": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

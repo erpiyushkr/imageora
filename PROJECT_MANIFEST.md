@@ -11,10 +11,12 @@ Architecture Summary
 - Browser-first, worker-based heavy processing.
 - One tool per folder, modular design.
 - TypeScript-only codebase.
+- GitHub Pages static export.
+- Deterministic requirement parsing before optional browser-side AI.
 
 Hosting Strategy
 
-- GitHub Pages for documentation and marketing. No server-side routes without a decision file.
+- GitHub Pages for the full public application. No server-side routes without a decision file.
 
 Tech Stack
 
@@ -27,24 +29,18 @@ Tech Stack
 
 Folder Structure
 
-- ai/
-- rules/
-- context/
-- decisions/
-- roadmap/
-- prompts/
-- sessions/
-- src/
-- tools/
-- shared/
-- components/
-- hooks/
-- workers/
-- models/
-- utils/
-- lib/
-- public/
-- docs/
+- `src/` — Next.js static app and shared presentation components.
+- `tools/` — one folder per independent tool.
+- `tools/image-optimizer/` — optimizer scaffold and module boundaries.
+- `presets/` — schemas, verified presets, and project memory.
+- `models/` — browser-side model policy and adapters.
+- `workers/` — worker architecture notes.
+- `context/` — current state, tool status, recent changes, project summary.
+- `decisions/` — architecture decision records.
+- `docs/` — product and hosting notes.
+- `prompts/` — reusable agent instructions.
+- `sessions/` — dated work logs.
+- `rules/` — invariant rules.
 
 Current Phase
 
@@ -55,11 +51,16 @@ Completed
 - Governance and rulebooks
 - Decision log scaffolding
 - Prompt templates and session system
+- Static app/tooling scaffold
+- Image optimizer architecture
+- Preset schema and memory scaffold
 
 Pending
 
-- Tool scaffolding
-- CI & TypeScript tooling
+- Implement real image decode/encode pipeline
+- Implement requirement parser
+- Implement worker runtime
+- Add test fixtures and browser verification
 
 Rules & Golden Rules
 
